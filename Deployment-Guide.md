@@ -95,7 +95,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
     If the deployment fails, see this section of the Troubleshooting guide.
 
-**IMPORTANT:** If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](https://github.com/OfficeDev/microsoft-teams-app-contactgrouplookup/wiki/Custom-domain-option) before continuing any further.
+**IMPORTANT:** If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](https://github.com/gence/microsoft-teams-app-contactgrouplookup/wiki/Custom-domain-option) before continuing any further.
 
 ## Step 3: Set up authentication
 
