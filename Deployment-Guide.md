@@ -57,7 +57,7 @@ We recommend that you copy these values into a text file, using an application l
 
 1.  Click on the "Deploy to Azure" button below.
 
- [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%gence%2Fmicrosoft-teams-app-contactgrouplookup%2Fmaster%2FDeployment%2Fazuredeploy.json)
+ [![Deploy to Azure](http://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%gence%2Fmicrosoft-teams-app-contactgrouplookup%2Fmaster%2FDeployment%2Fazuredeploy.json)
 
 2. When prompted, log in to your Azure subscription.
 
@@ -203,7 +203,9 @@ NOTE: It might take 24 hours for this change to take place organization wide.
    - Name this package “`manifest.zip”`.
    -  Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.
    
-	 [[/Images/ZipPackage.png|Zip Package]]
+	 
+<img width="266" alt="ZipPackage" src="https://user-images.githubusercontent.com/8249350/167254257-b50eb818-3a37-4d7f-b651-094fc820e511.png">
+
        
 ## Step 6: Run the apps in Microsoft Teams
 
