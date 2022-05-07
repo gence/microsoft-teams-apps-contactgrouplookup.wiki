@@ -12,7 +12,7 @@ To begin, you will need:
     - Azure Key Vault
 
  - A copy of the Contact Group Lookup app GitHub [repo](https://github.com/gence/microsoft-teams-app-contactgrouplookup) 
- -  **NOTE:** If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](https://github.com/gence/microsoft-teams-app-contactgrouplookup/wiki/Custom-domain-option) first.
+ -  **NOTE:** If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](https://github.com/gence/microsoft-teams-apps-contactgrouplookup/wiki/Custom-Domain-Option) first.
 
          
 ## Step 1: Register Azure AD application
