@@ -1,4 +1,4 @@
-##Contact Group Lookup App Template
+## Contact Group Lookup App Template
 
 A Contact Group (sometimes referred to as a distribution list) is useful for organizations to manage communication with a group of individuals. Examples of contact groups include members of an emergency response team at a hospital, employees who work in a particular building, or employees who share a common hobby.
 The Contact Group Lookup app makes it easier to interact with members of a contact group directly from Microsoft Teams. Using the app, you can quickly view and chat with members, see their status on Teams, and even start a group chat with multiple members of the Contact Group.
