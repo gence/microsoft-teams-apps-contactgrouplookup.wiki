@@ -1,3 +1,4 @@
+
 ## Contact Group Lookup App Template
 
 A Contact Group (sometimes referred to as a distribution list) is useful for organizations to manage communication with a group of individuals. Examples of contact groups include members of an emergency response team at a hospital, employees who work in a particular building, or employees who share a common hobby.
@@ -12,9 +13,9 @@ An example workflow in the app is described below:
 The following images show examples of the user interface of the app:
 ![SearchContactGroups](https://user-images.githubusercontent.com/8249350/167253890-b4716040-0c1c-4a70-b7ad-823018f83959.png)
 
-[[/Images/FavoritesScreen.png|Favorited contact groups]]
+![FavoritesScreen](https://user-images.githubusercontent.com/8249350/167253972-42f20f49-b762-4b23-8a45-203871957969.png)
 
-[[/Images/InitiateChat.png|Initiate Teams chat with group members]]
+![InitiateChat](https://user-images.githubusercontent.com/8249350/167253977-33252bcc-738b-4cd1-b6f4-561703e3bee0.png)
 
 ### Known issue:
 The app is currently not supported on iOS devices. We are actively working on fixing the issue and will update the repo as soon as it is available.
